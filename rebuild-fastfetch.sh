@@ -25,7 +25,7 @@ su - skand -c "
     fi
 
     # Compile with CMake
-    cmake -B build -S . -DENABLE_VULKAN=OFF
+    cmake -B build -S . -DENABLE_VULKAN=OFF -DENABLE_OPENCL=OFF
     cmake --build build -j\$(nproc)
 
     # Push updated branch to GitHub if origin is configured
